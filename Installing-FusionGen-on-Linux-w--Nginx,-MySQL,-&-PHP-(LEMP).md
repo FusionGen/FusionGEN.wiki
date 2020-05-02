@@ -1,13 +1,13 @@
 # FusionGen + LEMP = ❤️ 
-Installing FusionGEN on a LEMP stack is extremely easy and only takes 6 simple steps. 
+Installing FusionGen on a LEMP stack is extremely easy and only takes 6 simple steps. 
  
 ##### What this guide covers (and doesn't)
-This guide will not cover installing LEMP on your machine or other aspects other than setting up FusionGEN to work on a LEMP Stack and assumes you have all the necessary applications and modules.
+This guide will not cover installing LEMP on your machine or other aspects other than setting up FusionGen to work on a LEMP Stack and assumes you have all the necessary applications and modules.
  
 This guide also assumes that you, as the end user, know basic Linux functions and commands. 
 
 #### What is LEMP?
-LEMP is a variation of the ubiquitous LAMP stack used for developing and deploying web applications. Traditionally, LAMP consists of Linux, Apache, MySQL, and PHP. Due to its modular nature, the components can easily be swapped out. With LEMP, Apache is replaced with the lightweight yet powerful Nginx.We use the abbreviation LEMP due to the pronunciation for Nginx: Engine-X (en-juhn-ecks). 
+LEMP is a variation of the ubiquitous LAMP stack used for developing and deploying web applications. Traditionally, LAMP consists of Linux, Apache, MySQL, and PHP. Due to its modular nature, the components can easily be swapped out. With LEMP, Apache is replaced with the lightweight yet powerful Nginx. We use the abbreviation LEMP due to the pronunciation for Nginx: Engine-X (en-juhn-ecks). 
 
 ## Set Up Guide
 
@@ -17,7 +17,7 @@ LEMP is a variation of the ubiquitous LAMP stack used for developing and deployi
 2. Clone the [Repository][fgen_repo]
 
 3. Change ownership settings of files to include the group of Nginx *(This may require elevated privileges)*.
-    * `chown -R {user}:{group} {FusionGEN Directory}`
+    * `chown -R {user}:{group} {FusionGen Directory}`
     * Example: *chown -R jiinx:www-data /var/www/fgen*
 4. Change persmissions on directory to allow group write
     * `chmod -R {fusionGEN Directory} 775`
