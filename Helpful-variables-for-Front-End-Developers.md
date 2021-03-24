@@ -21,3 +21,7 @@ FusionGen utilizes variables available to front-end developers
 ##### $slider
 - Load Image Slider
 - `{foreach from=$slider item=image}<a href="{$image.link}"><img src="{$image.image}" title="{$image.text}"/></a>{/foreach} `
+
+##### MISCS
+- {CHARACTER} This pulls the CharacterID or CharacterNAME from the Characters Database (Example: OMGhixD)
+- {ACCOUNT} This pulls the AccountID or AccountNAME from the Account Database (Example: OMGhixD)
