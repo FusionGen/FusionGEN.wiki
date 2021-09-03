@@ -5,7 +5,7 @@ Quick Navigation:
 1. [Useful Information](Useful-Information)
 2. [Front-End Variables](Helpful-variables-for-Front-End-Developers)
 
-#### How-tos
+#### How-to
 1. [LEMP Stack and FusionGen](Installing-FusionGen-on-Linux-w--Nginx,-MySQL,-&-PHP-(LEMP))
 2. [Windows WSL Web Server](Development-Server-using-(WSL))
 
